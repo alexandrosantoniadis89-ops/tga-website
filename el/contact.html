@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="el">
+<head>
+<meta charset="utf-8"/>
+<title>Επικοινωνία — TGA Angelopoulos</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../css/styles.css" rel="stylesheet"/>
+<style>
+    .contact-address-strip{
+      margin-top:16px;
+      padding-left:2px;
+    }
+    .contact-address-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:22px;
+      align-items:start;
+    }
+    .contact-strip-title{
+      font-weight:700;
+      font-size:13px;
+      letter-spacing:.2px;
+      opacity:.92;
+    }
+    .contact-strip-body{
+      margin-top:6px; /* slightly tighter than before, affects both columns equally */
+      line-height:1.5;
+    }
+
+    /* Compact team contacts (no sub-boxes, tighter spacing) */
+    .team-grid{ gap:12px; }
+    .person-card{ padding:14px; }
+    .person-head{ margin-bottom:8px; }
+    .person-meta{ margin-top:8px; display:grid; gap:8px; }
+    .person-line{ display:flex; gap:12px; align-items:baseline; }
+    .person-k{ font-size:12px; min-width:54px; opacity:.85; }
+    .person-v{ font-size:13px; }
+
+    /* Top contact lines */
+    .contact-line{ display:flex; gap:14px; align-items:flex-start; }
+    .contact-line-k{ font-weight:700; font-size:13px; letter-spacing:.2px; opacity:.92; min-width:62px; }
+    .contact-line-v{ display:flex; flex-direction:column; gap:4px; }
+    .contact-line-sub{ font-size:12px; opacity:.78; }
+
+
+    @media (max-width:860px){
+      .contact-address-grid{
+        grid-template-columns:1fr;
+        gap:14px;
+      }
+      .team-grid{
+        grid-template-columns:1fr;
+      }
+      .person-meta{ gap:5px; }
+      .person-k{ min-width:52px; }
+    }
+  </style>
+<meta content="Contact TGA Angelopoulos for service coordination, scheduling and marine engineering support worldwide." name="description"/></head>
+<body>
+<header class="header">
+<div class="wrap navwrap">
+<a aria-label="NAYA home" class="brand" href="index.html">
+<span class="brand-main">TGA</span>
+<span class="brand-sub">marine engineering</span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon"></span>
+</button>
+<div aria-hidden="true" class="nav-backdrop" data-nav-close=""></div>
+<nav aria-label="Primary" class="nav" id="site-nav">
+<a href="index.html">Αρχική</a>
+<a href="projects.html">Έργα</a>
+<a href="services.html">Υπηρεσίες</a>
+<a href="about.html">Σχετικά</a>
+<a class="active" href="contact.html">Επικοινωνία</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<section class="section">
+<h1>Επικοινωνία</h1>
+<p class="muted">Για συντονισμό εργασιών, προγραμματισμό, τεχνικά ερωτήματα ή υποστήριξη ανταλλακτικών, επικοινωνήστε μαζί μας με τα παρακάτω στοιχεία.</p>
+<p class="actions-row" style="margin-top:14px;">
+<a class="btn" href="mailto:info@tga-angelopoulos.com">Στείλτε email</a>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@nayacarpentry.com" rel="noopener" target="_blank">Email μέσω Gmail</a>
+<button class="btn" data-email="info@tga-angelopoulos.com" id="copyEmailBtn" type="button">Αντιγραφή email</button>
+</p>
+<div class="contact-lines" style="margin-top:14px;">
+<div class="contact-line">
+<div class="contact-line-k">Email</div>
+<div class="contact-line-v">
+<a class="contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>
+<span class="contact-line-sub muted">Προηγούμενο (παρακολουθείται): <a class="contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a></span>
+</div>
+</div>
+</div>
+<div style="margin-top:16px;">
+<div class="cardtitle">Επαφές Ομάδας</div>
+<p class="muted" style="margin:6px 0 0;">
+        Άμεσες επαφές για συντονισμό, τεχνική υποστήριξη και λογιστήριο.
+      </p>
+<div class="team-grid">
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Service Coordination</div>
+<div class="person-role muted">Scheduling · Port Calls · Planned Maintenance</div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Phone</span>
+<a class="person-v contact-inline-link" href="tel:+302100000000">+44 7907 139701</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Technical Support</div>
+<div class="person-role muted">Diagnostics · Repairs · Reporting</div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Phone</span>
+<a class="person-v contact-inline-link" href="tel:+302100000000">+44 7983 480065</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Operations</div>
+<div class="person-role muted">Logistics · Travel · Coordination</div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Phone</span>
+<a class="person-v contact-inline-link" href="tel:+302100000000">+44 7491 726515</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Accounts</div>
+<div class="person-role muted">Invoicing · Administration</div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Phone</span>
+<a class="person-v contact-inline-link" href="tel:+302100000000">+44 7739 312467</a>
+</div>
+</div></div>
+</div>
+<p class="muted" style="margin-top:12px;">
+        Αν δεν είστε σίγουροι με ποιον να επικοινωνήσετε, χρησιμοποιήστε το
+        <a class="contact-inline-link" href="mailto:info@tga-angelopoulos.com">info@tga-angelopoulos.com</a>.
+      </p>
+</div>
+<div class="contact-address-strip">
+<div class="contact-address-grid">
+<div>
+<div class="contact-strip-title">Έδρα</div>
+<div class="muted contact-strip-body">Greece</div>
+</div>
+<div>
+<div class="contact-strip-title">Καταχωρημένη Διεύθυνση Εταιρείας</div>
+<div class="muted contact-strip-body">Athens, Greece (address available on request)</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+<div>© TGA Angelopoulos — Με επιφύλαξη παντός δικαιώματος</div>
+<div class="footlinks">
+<a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn</a>
+<a href="privacy-policy.html">Πολιτική Απορρήτου</a>
+<div class="lang-switcher" id="langSwitch"><button aria-expanded="false" aria-haspopup="listbox" class="lang-fab" id="langBtn" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg></button><div class="lang-menu" id="langMenu" role="listbox"><button class="lang-item" data-lang="en" role="option" type="button">English</button><button class="lang-item" data-lang="el" role="option" type="button">Ελληνικά</button></div></div>
+</div>
+</div></footer>
+<script defer="" src="../js/script.js"></script>
+</body>
+</html>
